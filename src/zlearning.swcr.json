@@ -1,0 +1,24 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "",
+    "originalLanguage": "de",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "permissions": [
+    {
+      "softwareComponent": "ZCERT"
+    },
+    {
+      "softwareComponent": "ZCERT_VERIFY"
+    },
+    {
+      "softwareComponent": "ZSTUDENTS"
+    }
+  ],
+  "dependencies": [
+    {
+      "softwareComponent": "ZSTUDENTS"
+    }
+  ]
+}
